@@ -1,4 +1,4 @@
-export default async function handler(req, res) {
+/jimmy default async function handler(req, res) {
   const { messages } = req.body;
 
   const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
@@ -6,7 +6,7 @@ export default async function handler(req, res) {
     headers: {
       "Authorization": `Bearer ${process.env.OPENROUTER_API_KEY}`,
       "Content-Type": "application/json",
-      "HTTP-Referer": "https://jimmy-chat.vercel.app",
+      "HTTP-Referer": "https://gemma-chat-tau.vercel.app/",
       "X-Title": "Jimmy Chat",
     },
     body: JSON.stringify({
